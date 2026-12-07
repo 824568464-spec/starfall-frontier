@@ -1,6 +1,10 @@
 # Starfall Frontier
 
-A space exploration game for the make.fun bounty **"Make the best space exploration game"**.
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/824568464-spec/starfall-frontier/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/824568464-spec/starfall-frontier/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
+A space exploration game for the make.fun bounty **"Make the best space exploration game"** — https://make.fun/bounty/best-space-exploration-game-20261204-1200.
 
 You are the pilot of the survey ship **SS Kestrel-7**, charting the Helios Prime
 star system. Scan five worlds, find three hidden anomalies, mine asteroids,
